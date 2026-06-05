@@ -1,0 +1,188 @@
+*{
+  margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+html,body{
+   height: 100%;
+   width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#section-1{
+    height: 100%;
+    width: 100%;
+    padding: 20px;
+}
+.content{
+    height: 100%;
+    width: 100%;
+    background-image: url(https://miro.medium.com/v2/resize:fit:1100/format:webp/1*JuYNltkzW_hB0lcuRr8tYg.jpeg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    gap: 300px;
+    padding: 30px 10px;
+}
+.sec1-nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 18px;
+}
+.nav-btns{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.nav-btns a{
+    text-decoration: none;
+    color: white;
+}
+.nav-btns button{
+    background-color: transparent;
+    color: white;
+    padding: 10px 15px;
+    border: 1px solid white;
+}
+.sec1-title{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;   
+}
+.sec1-title h1{
+    font-size: 120px;
+}
+.sec1-title h4{
+    font-size: 25px;
+}
+.nav-line{
+
+    height: 6px;
+    width: 40px;
+    background-color: white;
+}
+#section-2{
+    height: 100%;
+    width: 100%;
+    padding: 20px;
+}
+.sec2-content{
+    width: 100%;
+    height: 100%;
+    background-color: #F5F7F6;
+}
+#section-3{
+    width: 100%;
+    height: 100%;
+     padding: 20px;
+     display: grid;
+     grid-template-columns: 1fr 1fr;
+     grid-template-rows: 1fr 1fr;
+     grid-template-areas: "left right"
+     "left right"
+     ;
+}
+.sec3-left{
+    
+    grid-area: left;
+    background-image: url(https://images.unsplash.com/photo-1551970634-747846a548cb?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+}
+.sec3-right{
+    color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    grid-area: right;
+    gap: 50px;
+}
+.sec3-head{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.sec3-head h1{
+    font-size: 45px;
+    font-weight: 700;
+}
+.sec3-right p{
+    width: 80%;
+    font-size: 20px;
+    font-weight: 500;
+    
+}
+.sec3-line{
+    background-color: black;
+    width: 60px;
+    height: 3px;
+}
+#section-4{
+    width: 100%;
+    height: 100%;
+     padding: 20px;
+     display: grid;
+     grid-template-columns: 1fr 1fr;
+     grid-template-rows: 1fr 1fr;
+     grid-template-areas: "top top"
+     "btm btm"
+     ;
+     color: black;
+}
+.sec4-top{
+   grid-area: top;
+     background-color: #F5F7F6;
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 13px;
+   
+}
+.sec4-top input{
+    border: none;
+    padding: 15px 60px;
+    background-color: white;
+}
+.sec4-top button{
+     background-color: transparent;
+    color: black;
+    padding: 5px 18px;
+    border: 1px solid black;
+}
+.sec4-top h1{
+    font-size: 45px;
+    font-weight: 700;
+}
+.sec4-btm{
+   grid-area: btm;
+   display: flex;
+   justify-content: space-around;
+    align-items: center;
+}
+.btm-logo{
+    display: flex;
+    gap: 10px;
+}
+.btm-logo i{
+    font-size: 35px;
+}
+.btm-btns{
+    display: flex;
+    gap: 20px;
+}
+.btm-btns a{
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+}
